@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: QuantLib-python
-  version: "1.44"
+  version: "1.44.1"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://github.com/lballabio/QuantLib-SWIG/releases/download/v${{ version }}/QuantLib-SWIG-${{ version }}.tar.gz
-  sha256: 2c9bcae42b560bf6798c55d6c27bd79077a889eb6c07463f539d4a6b960d96e0
+  sha256: e995efe09e32a2cdc29a79b4ddc3d18511c671689feeaa2a56ab63f58c83d6d0
   patches:
     - no-isolation.diff
 
